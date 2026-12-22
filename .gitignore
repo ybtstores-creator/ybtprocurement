@@ -1,0 +1,12 @@
+# Freebuff project metadata
+.freebuff/
+
+# Dependencies and build output (rebuilt with desktop/build-app.ps1)
+desktop/node_modules/
+desktop/dist/
+desktop/resources/php/
+desktop/resources/app/
+
+# Local OS files
+Thumbs.db
+.DS_Store
